@@ -183,21 +183,6 @@ namespace LumberjackNPC.NPCs
             shop.item[nextSlot].value = 60;
             nextSlot++;
 
-            shop.item[nextSlot].SetDefaults(ItemID.PineTreeBlock);
-            shop.item[nextSlot].value = 150;
-            nextSlot++;
-
-            shop.item[nextSlot].SetDefaults(ItemID.Cactus);
-            shop.item[nextSlot].value = 30;
-            nextSlot++;
-
-            if (NPC.downedMechBoss1 && NPC.downedMechBoss2 && NPC.downedMechBoss3)
-            {
-                shop.item[nextSlot].SetDefaults(ItemID.GlowingMushroom);
-                shop.item[nextSlot].value = 5000;
-                nextSlot++;
-            }
-
             shop.item[nextSlot].SetDefaults(ItemID.Ebonwood);
             shop.item[nextSlot].value = 70;
             nextSlot++;
@@ -210,6 +195,21 @@ namespace LumberjackNPC.NPCs
             {
                 shop.item[nextSlot].SetDefaults(ItemID.Pearlwood);
                 shop.item[nextSlot].value = 100;
+                nextSlot++;
+            }
+
+            shop.item[nextSlot].SetDefaults(ItemID.PineTreeBlock);
+            shop.item[nextSlot].value = 150;
+            nextSlot++;
+
+            shop.item[nextSlot].SetDefaults(ItemID.Cactus);
+            shop.item[nextSlot].value = 30;
+            nextSlot++;
+
+            if (NPC.downedMechBoss1 && NPC.downedMechBoss2 && NPC.downedMechBoss3)
+            {
+                shop.item[nextSlot].SetDefaults(ItemID.GlowingMushroom);
+                shop.item[nextSlot].value = 5000;
                 nextSlot++;
             }
 
